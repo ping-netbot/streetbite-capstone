@@ -50,28 +50,28 @@ presentation  ->  domain  <-  data
 
 ```
 flutter_app/
-âââ lib/
-â   âââ main.dart                  # Firebase bootstrap, DI, runApp
-â   âââ app.dart                   # MaterialApp, themes, locales, bloc providers
-â   âââ injection.dart             # GetIt registrations
-â   âââ core/                      # constants, errors, network, services, theme, routing, utils
-â   âââ data/
-â   â   âââ datasources/           # Dio, Firestore and shared_preferences sources
-â   â   âââ models/                # JSON / Firestore models (MealModel, AppUserModel, OrderModel)
-â   â   âââ repositories/          # implementations of the domain contracts
-â   âââ domain/
-â   â   âââ entities/              # Meal, AppUser, CartItem, Order, OrderItem, Vendor
-â   â   âââ repositories/          # contracts
-â   â   âââ services/payment/      # PaymentMethod, CashPayment, CardPayment
-â   â   âââ usecases/              # one class per use case
-â   âââ presentation/
-â   â   âââ blocs/                 # auth, meals, cart, theme, locale, favourites, orders, profile
-â   â   âââ screens/               # splash, onboarding, auth, home, meal_details, cart, vendor_map, profile
-â   â   âââ widgets/               # reusable widgets
-â   âââ l10n/                      # app_en.arb, app_ar.arb (+ generated output)
-âââ android/                       # permissions, Maps key, conditional google-services plugin
-âââ test/                          # unit and bloc tests
-âââ pubspec.yaml
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ lib/
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ main.dart                  # Firebase bootstrap, DI, runApp
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ app.dart                   # MaterialApp, themes, locales, bloc providers
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ injection.dart             # GetIt registrations
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ core/                      # constants, errors, network, services, theme, routing, utils
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ data/
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ datasources/           # Dio, Firestore and shared_preferences sources
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ models/                # JSON / Firestore models (MealModel, AppUserModel, OrderModel)
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ repositories/          # implementations of the domain contracts
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ domain/
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ entities/              # Meal, AppUser, CartItem, Order, OrderItem, Vendor
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ repositories/          # contracts
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ services/payment/      # PaymentMethod, CashPayment, CardPayment
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ usecases/              # one class per use case
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ presentation/
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ blocs/                 # auth, meals, cart, theme, locale, favourites, orders, profile
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ screens/               # splash, onboarding, auth, home, meal_details, cart, vendor_map, profile
+Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ widgets/               # reusable widgets
+Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ l10n/                      # app_en.arb, app_ar.arb (+ generated output)
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ android/                       # permissions, Maps key, conditional google-services plugin
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ test/                          # unit and bloc tests
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ pubspec.yaml
 ```
 
 ## Getting started
@@ -94,7 +94,7 @@ The Firebase project for this app exists: console name `StreetBite`, project id 
 free Spark plan. The Android app `com.streetbite.streetbite` is registered, Email/Password sign-in is
 enabled, and the generated `google-services.json` is committed at
 `flutter_app/android/app/google-services.json`. Steps 1-4 below are therefore already done for this
-project; step 5 (Firestore) is still open.
+project; step 5 (Firestore) is done too, so only step 6 (rebuild and run) is left.
 
 1. ~~Create a project in the Firebase console named `streetbite`.~~ Done: `streetbite-8bc20`.
 2. ~~Add an **Android** app with package name `com.streetbite.streetbite`.~~ Done: app id
@@ -102,8 +102,9 @@ project; step 5 (Firestore) is still open.
 3. ~~Download `google-services.json` and place it at `flutter_app/android/app/google-services.json`.~~
    Done: committed on this branch.
 4. ~~In **Authentication -> Sign-in method**, enable **Email/Password**.~~ Done.
-5. In **Firestore Database**, create a database and publish these rules (each user reaches only their
-   own document):
+5. ~~In **Firestore Database**, create a database and publish these rules (each user reaches only their
+   own document).~~ Done: database `(default)` created in production mode in `me-central1` (Doha), and
+   these rules are published:
 
 ```
 rules_version = '2';
@@ -189,4 +190,5 @@ results, Jira bug log, traceability matrix and the test closure summary.
   builds without regenerating the Android folder.
 * Guest mode exists so the UI can be reviewed before Firebase is configured; favourites, orders and the
   profile need a real account.
+
 
