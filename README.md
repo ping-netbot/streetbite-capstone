@@ -7,9 +7,9 @@ manual test pack and an Appium automation suite.
 
 ```
 streetbite-capstone/
-âââ flutter_app/     Flutter application (Clean Architecture, EN/AR, light/dark)
-âââ automation/      Appium + Java automation suite (BaseTest + five scenarios)
-âââ docs/qa/         Test plan, test cases, execution results, traceability, closure summary
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ flutter_app/     Flutter application (Clean Architecture, EN/AR, light/dark)
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ automation/      Appium + Java automation suite (BaseTest + five scenarios)
+Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ docs/qa/         Test plan, test cases, execution results, traceability, closure summary
 ```
 
 ## Where to look first
@@ -26,7 +26,9 @@ streetbite-capstone/
 * Firebase project created: console name `StreetBite`, project id `streetbite-8bc20`, Android app
   `com.streetbite.streetbite` registered, Email/Password sign-in enabled, on the free Spark plan. The
   generated `google-services.json` is committed at `flutter_app/android/app/google-services.json`.
-* Still open: the Firestore database and its rules, App Distribution to two testers, and the on-device QA
-  run. Those need the developer's device and tester addresses, and no distribution evidence is invented in
-  this repository.
+* Cloud Firestore database `(default)` created in production mode in `me-central1` (Doha), with the
+  per-user security rules from `flutter_app/README.md` published.
+* Still open: App Distribution to two testers and the on-device QA run. Those need the developer's device
+  and tester addresses, and no distribution evidence is invented in this repository.
+
 
