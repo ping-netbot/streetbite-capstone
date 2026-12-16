@@ -1,0 +1,169 @@
+{
+  "appName": "StreetBite",
+  "appTagline": "Street food, delivered fresh.",
+  "onboardingTitle1": "Discover street food near you",
+  "onboardingBody1": "Browse hundreds of dishes from the best street vendors around you.",
+  "onboardingTitle2": "Order in a few taps",
+  "onboardingBody2": "Add meals to your cart, pick cash or card, and place your order.",
+  "onboardingTitle3": "Made for you, in your language",
+  "onboardingBody3": "Switch between English and Arabic, light and dark mode whenever you like.",
+  "skip": "Skip",
+  "next": "Next",
+  "getStarted": "Get started",
+  "login": "Log in",
+  "signUp": "Sign up",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm password",
+  "fullName": "Full name",
+  "forgotPassword": "Forgot password?",
+  "noAccount": "Don't have an account?",
+  "haveAccount": "Already have an account?",
+  "loginSubtitle": "Welcome back! Sign in to keep ordering.",
+  "signUpSubtitle": "Create your account and start exploring.",
+  "logout": "Log out",
+  "home": "Home",
+  "searchHint": "Search meals",
+  "hotOffers": "Hot offers",
+  "featured": "Featured",
+  "popularMeals": "Popular meals",
+  "seeAll": "See all",
+  "addToCart": "Add to cart",
+  "addedToCart": "{meal} added to your cart",
+  "@addedToCart": {
+    "placeholders": {
+      "meal": {
+        "type": "String"
+      }
+    }
+  },
+  "viewCart": "View cart",
+  "cart": "Cart",
+  "cartEmpty": "Your cart is empty",
+  "cartEmptyHint": "Add a meal from the home screen to get started.",
+  "remove": "Remove",
+  "total": "Total",
+  "deliveryFee": "Delivery fee",
+  "placeOrder": "Place order",
+  "orderPlaced": "Order placed successfully",
+  "choosePayment": "Choose a payment method",
+  "cashOnDelivery": "Cash on delivery",
+  "cardPayment": "Card payment",
+  "mealDetails": "Meal details",
+  "category": "Category",
+  "area": "Origin",
+  "instructions": "Instructions",
+  "favourites": "Favourites",
+  "noFavourites": "No favourites yet",
+  "orders": "Orders",
+  "noOrders": "No orders yet",
+  "profile": "Profile",
+  "deviceDetails": "Device details",
+  "nearbyVendors": "Nearby vendors",
+  "cuisine": "Cuisine",
+  "rating": "Rating",
+  "retry": "Retry",
+  "loading": "Loading...",
+  "language": "Language",
+  "theme": "Theme",
+  "lightMode": "Light mode",
+  "darkMode": "Dark mode",
+  "english": "English",
+  "arabic": "Arabic",
+  "errorNetwork": "Check your connection and try again.",
+  "errorTimeout": "The request timed out. Please try again.",
+  "errorServer": "Something went wrong on our side. Please try again.",
+  "errorUnknown": "Something went wrong. Please try again.",
+  "errorFirebaseNotConfigured": "Accounts are not available until Firebase is configured for this build.",
+  "errorCacheEmpty": "There is no saved menu on this device yet.",
+  "errorSignInRequired": "Please sign in to continue.",
+  "validationNameRequired": "Enter your full name",
+  "validationNameCapital": "Start the name with a capital letter",
+  "validationEmailRequired": "Enter your email",
+  "validationEmailInvalid": "Enter a valid email address",
+  "validationPasswordRequired": "Enter your password",
+  "validationPasswordShort": "Use at least 6 characters",
+  "validationConfirmRequired": "Confirm your password",
+  "validationPasswordsMismatch": "Passwords do not match",
+  "authInvalidEmail": "No account was found with this email.",
+  "authWrongPassword": "Incorrect password. Please try again.",
+  "authEmailInUse": "An account already exists with this email.",
+  "authWeakPassword": "Choose a stronger password.",
+  "authTooManyRequests": "Too many attempts. Wait a moment and try again.",
+  "authUserDisabled": "This account has been disabled.",
+  "biometricTitle": "Unlock your profile",
+  "biometricReason": "Confirm your fingerprint to open your profile",
+  "biometricFailed": "We could not verify your fingerprint.",
+  "biometricUnavailable": "This device has no biometric sensor, so the profile opened without a check.",
+  "changePhoto": "Change photo",
+  "photoUpdated": "Profile photo updated",
+  "photoUpdateFailed": "Could not update the photo. Try again.",
+  "cachedMenuNotice": "Showing your saved menu while offline.",
+  "emptyMeals": "No meals found.",
+  "memberSince": "Member since {date}",
+  "@memberSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "cartItemCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@cartItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "num"
+      }
+    }
+  },
+  "orderNumber": "Order #{id}",
+  "@orderNumber": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "orderStatus": "Status",
+  "orderStatusPlaced": "Placed",
+  "paymentMethod": "Payment method",
+  "quantity": "Quantity",
+  "close": "Close",
+  "cancel": "Cancel",
+  "appVersion": "Version",
+  "vendorWindowTitle": "StreetBite vendor",
+  "addToFavourites": "Save to favourites",
+  "removeFromFavourites": "Remove from favourites",
+  "favouriteAdded": "Saved to favourites",
+  "favouriteRemoved": "Removed from favourites",
+  "searchResultsFor": "Results for \"{query}\"",
+  "@searchResultsFor": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "noSearchResults": "No meals match your search.",
+  "clearSearch": "Clear search",
+  "themeToggleTooltip": "Toggle light and dark mode",
+  "languageToggleTooltip": "Switch language",
+  "cartTooltip": "Open cart",
+  "mapTooltip": "Open vendor map",
+  "profileTooltip": "Open profile",
+  "biometricPromptHint": "Touch the sensor",
+  "freeDeliveryNote": "Free delivery on orders over EGP 200",
+  "orderSummary": "Order summary",
+  "noDeviceInfo": "Device details are unavailable on this platform.",
+  "guestUser": "Guest",
+  "continueAsGuest": "Continue without an account",
+  "guestModeNotice": "Firebase is not configured for this build. You can browse the menu, but favourites, orders and the profile need Firebase.",
+  "priceLabel": "EGP {amount}",
+  "@priceLabel": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  }
+}
