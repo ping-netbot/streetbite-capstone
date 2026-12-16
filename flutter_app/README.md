@@ -183,7 +183,7 @@ results, Jira bug log, traceability matrix and the test closure summary.
 * Card payment uses `CardPayment` with an authorisation callback; this build wires a callback that
   approves the amount so the order flow can be demonstrated. Replace it with the real gateway call
   (Paymob, Stripe, ...) before taking money. Cash on delivery needs no gateway.
-* The Gradle wrapper JAR is a binary and is not stored in this repository; running
-  `flutter create --platforms=android .` inside `flutter_app` restores it if a checkout lacks it.
+* The Gradle wrapper (`gradlew`, `gradlew.bat` and `gradle-wrapper.jar`) is committed so a fresh clone
+  builds without regenerating the Android folder.
 * Guest mode exists so the UI can be reviewed before Firebase is configured; favourites, orders and the
   profile need a real account.
