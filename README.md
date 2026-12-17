@@ -7,10 +7,23 @@ manual test pack and an Appium automation suite.
 
 ```
 streetbite-capstone/
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ flutter_app/     Flutter application (Clean Architecture, EN/AR, light/dark)
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ automation/      Appium + Java automation suite (BaseTest + five scenarios)
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ docs/qa/         Test plan, test cases, execution results, traceability, closure summary
+├── flutter_app/     Flutter application (Clean Architecture, EN/AR, light/dark)
+├── automation/      Appium + Java automation suite (BaseTest + five scenarios)
+└── docs/qa/         Test plan, test cases, execution results, traceability, closure summary
 ```
+
+## Brand and presentation
+
+![StreetBite](flutter_app/assets/images/branding/streetbite_logo.png)
+
+The mark is a rounded tile in the app's primary orange with a bite taken out of the top-right corner
+and an amber crumb left behind. The wordmark keeps "Street" in ink and "Bite" in the primary colour.
+The source files live in `flutter_app/assets/images/branding/` and are declared in `pubspec.yaml`;
+colours, type and usage rules are in [docs/branding.md](docs/branding.md).
+
+The capstone presentation covers the three parts the brief asks for: the development and planning
+process, the app feature showcase, and the developer introduction. It is committed as an editable
+`.pptx` with the exported PDF next to it in [docs/presentation/](docs/presentation/).
 
 ## Where to look first
 
@@ -19,6 +32,8 @@ streetbite-capstone/
 | Read the app documentation, architecture and setup steps | [flutter_app/README.md](flutter_app/README.md) |
 | Run the automation suite | [automation/README.md](automation/README.md) |
 | Read the QA plan and results | [docs/qa/test-plan.md](docs/qa/test-plan.md) |
+| See the logo, colours and type | [docs/branding.md](docs/branding.md) |
+| Open the capstone presentation | [docs/presentation/streetbite-capstone-deck.pptx](docs/presentation/streetbite-capstone-deck.pptx) (PDF beside it) |
 
 ## Status
 
