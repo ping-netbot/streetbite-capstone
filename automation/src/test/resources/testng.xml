@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="StreetBite suite" verbose="1">
+  <test name="Login">
+    <classes>
+      <class name="com.streetbite.automation.tests.LoginTests"/>
+    </classes>
+  </test>
+  <test name="Home and cart">
+    <classes>
+      <class name="com.streetbite.automation.tests.HomeScrollTests"/>
+      <class name="com.streetbite.automation.tests.CartTests"/>
+    </classes>
+  </test>
+</suite>

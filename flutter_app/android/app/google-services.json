@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "212804421520",
+    "project_id": "streetbite-8bc20",
+    "storage_bucket": "streetbite-8bc20.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:212804421520:android:7471b7dc63367886225515",
+        "android_client_info": {
+          "package_name": "com.streetbite.streetbite"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFfBGj5bfJISlIe9t7stw6VpttgVz3so4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,21 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Generated localisations (run `flutter gen-l10n` or `flutter pub get`)
+lib/l10n/generated/
+
+# Firebase / signing secrets - never commit these
+android/app/google-services.json
+android/key.properties
+*.jks
+*.keystore
+
+# OS noise
+.DS_Store

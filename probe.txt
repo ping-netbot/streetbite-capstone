@@ -1,3 +1,0 @@
-# probe
-line two of content
-line three
