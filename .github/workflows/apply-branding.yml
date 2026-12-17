@@ -1,5 +1,7 @@
 name: apply-branding
-on: workflow_dispatch
+on:
+  push:
+    branches: [feature/branding]
 permissions:
   contents: write
 jobs:
@@ -12,7 +14,7 @@ jobs:
       - name: Unpack the branding bundle
         run: |
           tar -xzf publish_bundle.tar.gz
-          rm -f publish_bundle.tar.gz .github/workflows/apply-branding.yml
+          rm -f publish_bundle.tar.gz apply-branding.yml .github/workflows/apply-branding.yml
           git config user.name "ping-netbot"
           git config user.email "ping-netbot@users.noreply.github.com"
           git add -A
