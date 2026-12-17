@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="StreetBite mark">
+  <title>StreetBite mark</title>
+  <defs>
+    <clipPath id="tile">
+      <rect x="46" y="46" width="932" height="932" rx="210" ry="210"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect x="46" y="46" width="932" height="932" rx="210" ry="210" fill="#FF6B35"/>
+    <circle cx="940" cy="84" r="210" fill="#000" fill-opacity="0"/>
+  </g>
+  <circle cx="940" cy="84" r="210" fill="none"/>
+  <circle cx="940" cy="84" r="53" fill="#F7B32B"/>
+  <mask id="bite">
+    <rect width="1024" height="1024" fill="#fff"/>
+    <circle cx="940" cy="84" r="210" fill="#000"/>
+  </mask>
+  <g mask="url(#bite)">
+    <rect x="46" y="46" width="932" height="932" rx="210" ry="210" fill="#FF6B35"/>
+  </g>
+  <circle cx="940" cy="84" r="53" fill="#F7B32B"/>
+</svg>

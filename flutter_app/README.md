@@ -50,28 +50,28 @@ presentation  ->  domain  <-  data
 
 ```
 flutter_app/
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ lib/
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ main.dart                  # Firebase bootstrap, DI, runApp
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ app.dart                   # MaterialApp, themes, locales, bloc providers
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ injection.dart             # GetIt registrations
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ core/                      # constants, errors, network, services, theme, routing, utils
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ data/
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ datasources/           # Dio, Firestore and shared_preferences sources
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ models/                # JSON / Firestore models (MealModel, AppUserModel, OrderModel)
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ repositories/          # implementations of the domain contracts
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ domain/
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ entities/              # Meal, AppUser, CartItem, Order, OrderItem, Vendor
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ repositories/          # contracts
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ services/payment/      # PaymentMethod, CashPayment, CardPayment
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ usecases/              # one class per use case
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ presentation/
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ blocs/                 # auth, meals, cart, theme, locale, favourites, orders, profile
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ screens/               # splash, onboarding, auth, home, meal_details, cart, vendor_map, profile
-Ã¢ÂÂ   Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ widgets/               # reusable widgets
-Ã¢ÂÂ   Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ l10n/                      # app_en.arb, app_ar.arb (+ generated output)
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ android/                       # permissions, Maps key, conditional google-services plugin
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ test/                          # unit and bloc tests
-Ã¢ÂÂÃ¢ÂÂÃ¢ÂÂ pubspec.yaml
+├── lib/
+│   ├── main.dart                  # Firebase bootstrap, DI, runApp
+│   ├── app.dart                   # MaterialApp, themes, locales, bloc providers
+│   ├── injection.dart             # GetIt registrations
+│   ├── core/                      # constants, errors, network, services, theme, routing, utils
+│   ├── data/
+│   │   ├── datasources/           # Dio, Firestore and shared_preferences sources
+│   │   ├── models/                # JSON / Firestore models (MealModel, AppUserModel, OrderModel)
+│   │   └── repositories/          # implementations of the domain contracts
+│   ├── domain/
+│   │   ├── entities/              # Meal, AppUser, CartItem, Order, OrderItem, Vendor
+│   │   ├── repositories/          # contracts
+│   │   ├── services/payment/      # PaymentMethod, CashPayment, CardPayment
+│   │   └── usecases/              # one class per use case
+│   ├── presentation/
+│   │   ├── blocs/                 # auth, meals, cart, theme, locale, favourites, orders, profile
+│   │   ├── screens/               # splash, onboarding, auth, home, meal_details, cart, vendor_map, profile
+│   │   └── widgets/               # reusable widgets
+│   └── l10n/                      # app_en.arb, app_ar.arb (+ generated output)
+├── android/                       # permissions, Maps key, conditional google-services plugin
+├── test/                          # unit and bloc tests
+└── pubspec.yaml
 ```
 
 ## Getting started
